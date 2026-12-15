@@ -1,0 +1,21 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:Georgia,"Times New Roman",serif;color:#f6efe0;background:radial-gradient(ellipse at 50% 0%,#1d3557 0%,#0b1426 60%,#060b16 100%);min-height:100vh;display:flex;align-items:center;justify-content:center;overflow-x:hidden;text-align:center}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:0}
+main{position:relative;z-index:1;width:100%;max-width:560px;padding:32px 22px}
+.star{font-size:44px;color:#f4c95d;text-shadow:0 0 18px rgba(244,201,93,.7);animation:glow 3s ease-in-out infinite}
+@keyframes glow{50%{text-shadow:0 0 32px rgba(244,201,93,1)}}
+h1{font-weight:normal;font-size:30px;line-height:1.25;margin:14px 0 6px}
+h1 b{color:#f4c95d;font-weight:normal}
+.sub{font-family:-apple-system,system-ui,sans-serif;font-size:15px;opacity:.75;margin-bottom:28px}
+.count{display:flex;gap:10px;justify-content:center;margin:0 auto 26px}
+.cell{flex:1;max-width:96px;background:rgba(255,255,255,.07);border:1px solid rgba(244,201,93,.35);border-radius:14px;padding:14px 4px 10px}
+.num{font-size:38px;font-variant-numeric:tabular-nums;color:#fff}
+.lbl{font-family:-apple-system,system-ui,sans-serif;font-size:11px;letter-spacing:.12em;text-transform:uppercase;opacity:.6;margin-top:4px}
+.hint{font-family:-apple-system,system-ui,sans-serif;font-size:14px;opacity:.6}
+#reveal{display:none;animation:fade 1.4s ease both}
+@keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(244,201,93,.4);border-radius:18px;padding:28px 24px;margin-top:22px;text-align:left;font-size:18px;line-height:1.6}
+.card p+p{margin-top:14px}
+.firma{margin-top:22px;text-align:right;font-style:italic;color:#f4c95d}
+.open #wait{display:none}.open #reveal{display:block}
